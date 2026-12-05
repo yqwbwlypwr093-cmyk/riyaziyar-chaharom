@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1200" viewBox="0 0 1600 1200">
+<defs>
+ <linearGradient id="sky" x2="0" y2="1"><stop stop-color="#bdeaff"/><stop offset="1" stop-color="#fff5df"/></linearGradient>
+ <linearGradient id="rainbow" x2="0" y2="1"><stop stop-color="#ff8585"/><stop offset=".25" stop-color="#ffc86d"/><stop offset=".5" stop-color="#fff18a"/><stop offset=".75" stop-color="#8ed9a6"/><stop offset="1" stop-color="#8ab8ff"/></linearGradient>
+ <pattern id="dots" width="90" height="90" patternUnits="userSpaceOnUse"><circle cx="12" cy="16" r="3" fill="#fff" opacity=".8"/><circle cx="64" cy="62" r="2.5" fill="#f7b7c8" opacity=".6"/></pattern>
+</defs>
+<rect width="1600" height="1200" fill="url(#sky)"/><rect width="1600" height="1200" fill="url(#dots)"/>
+<!-- soft clouds -->
+<g fill="#fff" opacity=".9"><path d="M90 190c-45 0-48-61-4-70 10-48 83-55 105-9 49-20 91 19 75 58 45 26 18 76-25 76H90c-43 0-53-43-0-55z"/><path d="M1170 160c-34-4-42-49-8-64 8-44 70-52 90-12 38-15 72 16 59 48 35 20 16 59-18 59h-120c-32 0-39-31-3-31z"/></g>
+<!-- rainbow -->
+<path d="M1160 370a230 230 0 0 1 460 0" fill="none" stroke="url(#rainbow)" stroke-width="42" stroke-linecap="round" opacity=".85"/>
+<!-- sun -->
+<g transform="translate(1370 120)"><g stroke="#ffc34f" stroke-width="15" stroke-linecap="round"><path d="M0-85v-25M0 85v25M-85 0h-25M85 0h25M-60-60l-18-18M60 60l18 18M60-60l18-18M-60 60l-18 18"/></g><circle r="62" fill="#ffdb67"/><circle cx="-22" cy="-8" r="7" fill="#654b48"/><circle cx="22" cy="-8" r="7" fill="#654b48"/><path d="M-20 18q20 25 40 0" fill="none" stroke="#e97861" stroke-width="7" stroke-linecap="round"/></g>
+<!-- hill -->
+<path d="M0 870Q300 710 620 850T1250 825T1600 800V1200H0Z" fill="#b9e8b3"/>
+<path d="M0 1000Q330 850 700 980T1600 930V1200H0Z" fill="#d5efb9"/>
+<!-- schoolhouse -->
+<g transform="translate(110 560)"><rect x="0" y="115" width="270" height="230" rx="18" fill="#fff1d2" stroke="#bd865c" stroke-width="10"/><path d="M-25 125L135 0l160 125Z" fill="#f28e78" stroke="#bd865c" stroke-width="10"/><rect x="108" y="230" width="65" height="115" rx="12" fill="#79b8e9" stroke="#fff" stroke-width="8"/><rect x="32" y="165" width="54" height="54" rx="8" fill="#a5dfff" stroke="#fff" stroke-width="8"/><rect x="190" y="165" width="54" height="54" rx="8" fill="#a5dfff" stroke="#fff" stroke-width="8"/><circle cx="135" cy="90" r="28" fill="#fff" stroke="#bd865c" stroke-width="7"/><path d="M135 90V70M135 90l16 8" stroke="#56758d" stroke-width="6" stroke-linecap="round"/></g>
+<!-- giant pencil -->
+<g transform="translate(1370 620) rotate(25)"><rect x="-28" y="-180" width="56" height="310" rx="14" fill="#ffd45c" stroke="#d49a3b" stroke-width="7"/><path d="M-28-180L0-240l28 60Z" fill="#f3b49b" stroke="#d49a3b" stroke-width="7"/><path d="M-9-221L0-240l9 19" fill="#555"/><rect x="-28" y="85" width="56" height="45" fill="#f28c9a"/><path d="M-28 130H28" stroke="#d49a3b" stroke-width="7"/></g>
+<!-- books -->
+<g transform="translate(660 900)"><rect x="0" y="0" width="310" height="68" rx="14" fill="#f48f86" stroke="#fff" stroke-width="8"/><rect x="18" y="72" width="325" height="68" rx="14" fill="#78c89d" stroke="#fff" stroke-width="8"/><rect x="-12" y="144" width="340" height="68" rx="14" fill="#83b9ee" stroke="#fff" stroke-width="8"/><path d="M45 15v38M55 86v38M28 159v38" stroke="#fff" stroke-width="8" opacity=".8"/></g>
+<!-- floating maths -->
+<g font-family="Trebuchet MS,Arial,sans-serif" font-weight="bold" text-anchor="middle" opacity=".8"><text x="500" y="260" font-size="100" fill="#e78ab0">＋</text><text x="1030" y="310" font-size="105" fill="#65b9a2">÷</text><text x="470" y="640" font-size="100" fill="#7faee9">×</text><text x="1100" y="690" font-size="90" fill="#e7ad54">＝</text><text x="780" y="190" font-size="76" fill="#a88be0">1  2  3</text></g>
+<!-- flowers -->
+<g transform="translate(500 1040)"><g fill="#ffbd5b"><circle cx="0" cy="-18" r="14"/><circle cx="18" cy="0" r="14"/><circle cx="0" cy="18" r="14"/><circle cx="-18" cy="0" r="14"/></g><circle r="9" fill="#f18d91"/><path d="M0 32v65" stroke="#65a978" stroke-width="7"/><path d="M0 70q-28-22-35 0q20 20 35 0" fill="#79c98d"/></g>
+<g transform="translate(1150 1060)"><g fill="#a995e9"><circle cx="0" cy="-18" r="14"/><circle cx="18" cy="0" r="14"/><circle cx="0" cy="18" r="14"/><circle cx="-18" cy="0" r="14"/></g><circle r="9" fill="#ffd45c"/><path d="M0 32v65" stroke="#65a978" stroke-width="7"/><path d="M0 70q-28-22-35 0q20 20 35 0" fill="#79c98d"/></g>
+<!-- small stars -->
+<g fill="#ffd36c" opacity=".9"><path d="M620 490l12 28 30 3-23 19 7 30-26-16-26 16 7-30-23-19 30-3z"/><path d="M1000 500l9 20 22 2-17 14 5 22-19-12-19 12 5-22-17-14 22-2z"/></g>
+</svg>
