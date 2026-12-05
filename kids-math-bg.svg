@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1000" viewBox="0 0 1600 1000">
+<defs>
+ <linearGradient id="sky" x2="0" y2="1"><stop stop-color="#b9edff"/><stop offset=".58" stop-color="#fff3f6"/><stop offset="1" stop-color="#e8ffd9"/></linearGradient>
+ <linearGradient id="rainbow" x2="1" y2="0"><stop stop-color="#ff7b9b"/><stop offset=".25" stop-color="#ffc85b"/><stop offset=".5" stop-color="#fff06b"/><stop offset=".75" stop-color="#75dca8"/><stop offset="1" stop-color="#7b9cff"/></linearGradient>
+</defs>
+<rect width="1600" height="1000" fill="url(#sky)"/>
+<g opacity=".8" fill="none" stroke-linecap="round">
+ <path d="M470 330a330 330 0 0 1 660 0" stroke="#ff8aa5" stroke-width="32"/>
+ <path d="M505 330a295 295 0 0 1 590 0" stroke="#ffc85b" stroke-width="28"/>
+ <path d="M535 330a265 265 0 0 1 530 0" stroke="#83dcae" stroke-width="26"/>
+ <path d="M565 330a235 235 0 0 1 470 0" stroke="#7ea8ff" stroke-width="24"/>
+</g>
+<g fill="#fff" opacity=".92"><ellipse cx="180" cy="180" rx="90" ry="35"/><circle cx="130" cy="160" r="42"/><circle cx="200" cy="145" r="52"/><ellipse cx="1410" cy="210" rx="110" ry="38"/><circle cx="1350" cy="190" r="44"/><circle cx="1435" cy="170" r="55"/></g>
+<g transform="translate(1260 85)"><circle r="65" fill="#ffd95f"/><g stroke="#ffbf3e" stroke-width="12" stroke-linecap="round"><path d="M0-95v-24M0 95v24M-95 0h-24M95 0h24M-67-67l-18-18M67 67l18 18M67-67l18-18M-67 67l-18 18"/></g><circle cx="-22" cy="-8" r="7" fill="#684c45"/><circle cx="22" cy="-8" r="7" fill="#684c45"/><path d="M-22 20q22 28 44 0" fill="none" stroke="#684c45" stroke-width="7" stroke-linecap="round"/><circle cx="-38" cy="13" r="9" fill="#ff9e9e"/><circle cx="38" cy="13" r="9" fill="#ff9e9e"/></g>
+<g transform="translate(110 490)"><rect x="0" y="0" width="250" height="280" rx="25" fill="#ffd47a" stroke="#c77b45" stroke-width="10"/><path d="M0 80h250M0 150h250" stroke="#fff1b5" stroke-width="10"/><rect x="42" y="35" width="70" height="90" rx="12" fill="#8bd7ff"/><rect x="140" y="35" width="70" height="90" rx="12" fill="#8bd7ff"/><path d="M125 0v280" stroke="#c77b45" stroke-width="8"/><path d="M95 280v-70q30-45 60 0v70" fill="#f28d73" stroke="#c77b45" stroke-width="8"/></g>
+<g transform="translate(1230 520)"><path d="M0 260q80-80 160 0" fill="#8fdc8b"/><rect x="42" y="60" width="80" height="190" rx="15" fill="#77b6ed"/><path d="M42 100h80M42 150h80M42 200h80" stroke="#fff" stroke-width="9"/><path d="M22 60h120l-60-45z" fill="#ff9b83"/></g>
+<g transform="translate(560 700)"><path d="M-130 110q0-110 130-110t130 110v90h-260z" fill="#fff" stroke="#68b7c8" stroke-width="12"/><path d="M-115 115q115-70 230 0" fill="none" stroke="#68b7c8" stroke-width="10"/><path d="M0 10v175" stroke="#68b7c8" stroke-width="9"/></g>
+<g transform="translate(890 730) rotate(-13)"><rect x="-28" y="-180" width="56" height="240" rx="12" fill="#ffc94e" stroke="#d99a32" stroke-width="6"/><path d="M-28-180l28-55 28 55" fill="#f6a17f" stroke="#d99a32" stroke-width="6"/><path d="M-8-220l8-15 8 15" fill="#444"/></g>
+<g fill="#ff8bb1"><path d="M390 190l14 36 38 3-29 24 9 37-32-20-32 20 9-37-29-24 38-3z"/><path d="M1120 420l12 30 32 2-24 20 8 31-28-17-27 17 7-31-24-20 32-2z"/></g>
+<g fill="#6ab7ce" font-family="sans-serif" font-weight="bold" font-size="68"><text x="250" y="390">۲ + ۳ = ؟</text><text x="1110" y="390">۱ ۲ ۳</text></g>
+<g fill="#f7a4bd"><circle cx="420" cy="600" r="18"/><circle cx="1090" cy="620" r="15"/><circle cx="280" cy="850" r="13"/><circle cx="1370" cy="850" r="16"/></g>
+<g fill="#83dcae"><path d="M0 930q100-80 200 0t200 0t200 0t200 0t200 0t200 0t200 0t200 0v70H0z"/></g>
+</svg>
