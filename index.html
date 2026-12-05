@@ -94,6 +94,20 @@ body>*{position:relative;z-index:1}
   body{background-attachment:scroll !important}
   body:before{font-size:25px;line-height:3;letter-spacing:7px;opacity:.17}
 }
+
+/* استفاده از تصویر نقاشی کودکانه اختصاصی */
+body{
+ background-color:#eaf8ff !important;
+ background-image:url("kids-math-bg.svg") !important;
+ background-position:center center !important;
+ background-size:cover !important;
+ background-repeat:no-repeat !important;
+ background-attachment:fixed !important;
+}
+body:before{display:none !important;content:none !important}
+@media(max-width:700px){
+ body{background-position:center top !important;background-size:auto 100vh !important;background-attachment:scroll !important}
+}
 </style>
 </head>
 <body>
