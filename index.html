@@ -28,7 +28,7 @@
 <div class="question"><strong>۳) هر متر چند سانتی‌متر است؟</strong><label><input type="radio" name="q3" value="1"> ۱۰۰</label><label><input type="radio" name="q3" value="0"> ۱۰</label><label><input type="radio" name="q3" value="0"> ۱۰۰۰</label></div>
 <button onclick="grade()">بررسی پاسخ‌ها</button><p id="result" aria-live="polite"></p></section>
 <section class="panel"><h2>درباره پروژه</h2><p>ریاضی‌یار چهارم یک پروژه آموزشی مستقل است. درس‌ها و مثال‌های این وب‌سایت با بیان خودمان تهیه می‌شوند و جایگزین کتاب درسی یا آموزش معلم نیستند. برای تکمیل پوشش همه مباحث، محتوای فصل‌ها به‌تدریج گسترش می‌یابد.</p><p class="notice">این وب‌سایت وابسته به وزارت آموزش‌وپرورش نیست و وابستگی رسمی به ناشر کتاب درسی ندارد.</p></section>
-</main><footer>© ریاضی‌یار چهارم | <a href="privacy.html">حریم خصوصی</a> · <a href="terms.html">شرایط استفاده</a> · <a href="mailto:contact@example.com">تماس</a><p class="notice">نشانی ایمیل بالا نمونه است و باید پیش از انتشار با ایمیل واقعی مدیر سایت جایگزین شود.</p></footer>
+</main><footer>© ریاضی‌یار چهارم | <a href="privacy.html">حریم خصوصی</a> · <a href="terms.html">شرایط استفاده</a><p class="notice">راه ارتباطی مدیر سایت پس از تعیین نشانی رسمی به این بخش افزوده می‌شود.</p></footer>
 <script>
 function toggle(id){document.getElementById(id).classList.toggle('open')}
 function grade(){let score=0;for(let i=1;i<=3;i++){let a=document.querySelector('input[name=q'+i+']:checked');if(a&&a.value==='1')score++}document.getElementById('result').textContent='امتیاز شما: '+score+' از ۳';}
