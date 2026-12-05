@@ -43,12 +43,20 @@ header{
 #quiz{background:rgba(255,255,255,.94)}
 footer{color:#536b83}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.chapter{transition:none}}
+
+/* تصویرسازی کودکانه بخش خوش‌آمدگویی */
+.hero-welcome{display:grid;grid-template-columns:1.15fr .85fr;align-items:center;gap:14px;overflow:hidden;padding:clamp(20px,4vw,36px)}
+.hero-copy{position:relative;z-index:1}.welcome-chip{display:inline-block;background:#e4f6ed;color:#26734d;border-radius:30px;padding:3px 13px;font-size:13px;font-weight:bold}
+.hero-welcome h1{margin:10px 0;color:#164e63}.hero-art{min-width:0}.hero-art svg{display:block;width:100%;max-width:390px;margin:auto;height:auto}
+.start-link{display:inline-flex;align-items:center;gap:9px;margin-top:5px;padding:8px 18px;border-radius:12px;background:linear-gradient(110deg,#0e7490,#5474bd);color:white;text-decoration:none;font-weight:bold;box-shadow:0 6px 15px #176b8730}
+.start-link:hover{filter:brightness(.95)}
+@media(max-width:650px){.hero-welcome{grid-template-columns:1fr;text-align:center}.hero-art svg{max-width:290px}.hero-welcome .start-link{margin-inline:auto}}
 </style>
 </head>
 <body>
 <header><div class="wrap"><div class="brand">📘 ریاضی‌یار چهارم</div><div class="tag">ریاضی را قدم‌به‌قدم، با مثال و تمرین یاد بگیر!</div><nav class="nav"><a href="#chapters">فصل‌ها</a><a href="#quiz">آزمون</a><a href="privacy.html">حریم خصوصی</a><a href="terms.html">شرایط استفاده</a></nav></div></header>
 <main>
-<section class="hero"><h1>به ریاضی‌یار چهارم خوش آمدی</h1><p>اینجا مفاهیم ریاضی پایه چهارم را با زبان ساده، مثال‌های تازه و تمرین یاد می‌گیری. یک فصل را انتخاب کن و درس نمونه آن را باز کن.</p><p><strong>روش یادگیری:</strong> اول مفهوم را بخوان، سپس مثال را بررسی کن و در پایان خودت تمرین را حل کن.</p></section>
+<section class="hero hero-welcome"><div class="hero-copy"><span class="welcome-chip">🌟 یادگیری با شادی</span><h1>به ریاضی‌یار چهارم خوش آمدی</h1><p>اینجا مفاهیم ریاضی پایه چهارم را با زبان ساده، مثال‌های تازه و تمرین یاد می‌گیری. یک فصل را انتخاب کن و درس نمونه آن را باز کن.</p><p><strong>روش یادگیری:</strong> اول مفهوم را بخوان، سپس مثال را بررسی کن و در پایان خودت تمرین را حل کن.</p><a class="start-link" href="#chapters">بزن بریم! <span aria-hidden="true">←</span></a></div><div class="hero-art" role="img" aria-label="تصویر کتاب‌های رنگی، مداد و نمادهای ریاضی"><svg viewBox="0 0 440 300" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><circle cx="224" cy="148" r="118" fill="#dff4ff"/><circle cx="330" cy="62" r="27" fill="#ffe5a8"/><path d="M92 215c42-22 81-22 123 0v42c-42-22-81-22-123 0z" fill="#fff" stroke="#4d91b5" stroke-width="5"/><path d="M215 215c42-22 81-22 123 0v42c-42-22-81-22-123 0z" fill="#fff" stroke="#4d91b5" stroke-width="5"/><path d="M215 215v42" stroke="#4d91b5" stroke-width="4"/><path d="M105 218c34-13 67-13 98 0M232 218c31-13 63-13 94 0" fill="none" stroke="#a9d8e9" stroke-width="4" stroke-linecap="round"/><g transform="rotate(-17 282 160)"><rect x="267" y="95" width="23" height="128" rx="8" fill="#ffca55"/><path d="M267 95l11-22 12 22" fill="#f3a47d"/><path d="M275 78l3-6 4 6" fill="#34445a"/><rect x="267" y="202" width="23" height="21" fill="#f58b76"/></g><g fill="#4d91b5" font-family="Tahoma,Arial,sans-serif" font-weight="bold"><text x="85" y="92" font-size="35">＋</text><text x="333" y="151" font-size="34">÷</text><text x="127" y="164" font-size="27">۳</text><text x="300" y="245" font-size="29">×</text></g><path d="M78 120l7-13 7 13z" fill="#8ac9a7"/><path d="M355 92l8-14 8 14z" fill="#b9a4f5"/><circle cx="354" cy="204" r="7" fill="#ffb5a7"/></svg></div></section>
 <div class="ad">جایگاه تبلیغات — پس از تأیید و دریافت کد رسمی شبکه تبلیغاتی فعال می‌شود.</div>
 <section id="chapters"><h2>فصل‌های ریاضی چهارم</h2><div class="grid">
 <article class="chapter"><h3>۱. اعداد و الگوها</h3><p>ارزش مکانی، عددنویسی و الگوهای عددی</p><button onclick="toggle('l1')">مشاهده درس نمونه</button><div class="lesson" id="l1"><h4>ارزش مکانی</h4><p>هر رقم با توجه به جایگاهش ارزشی متفاوت دارد. در عدد ۴۳۲۵، رقم ۳ در جایگاه صدگان است و ارزش آن ۳۰۰ است.</p><div class="example">مثال: عدد ۵۰۷۲ یعنی ۵ هزار + ۰ صد + ۷ ده + ۲ یک.</div><p><strong>تمرین:</strong> ارزش رقم ۶ در عدد ۲۶۴۱ چیست؟</p></div></article>
