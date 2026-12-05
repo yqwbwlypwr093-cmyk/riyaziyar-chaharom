@@ -6,7 +6,45 @@
 <meta name="theme-color" content="#155e75"><title>ریاضی‌یار چهارم | یادگیری آسان ریاضی</title>
 <style>
 :root{--ink:#172554;--muted:#526078;--brand:#0e7490;--bg:#f4f8fb;--card:#fff;--line:#dce7ee}*{box-sizing:border-box}body{margin:0;font-family:Tahoma,Arial,sans-serif;background:var(--bg);color:var(--ink);line-height:2}header{background:linear-gradient(120deg,#164e63,#0e7490);color:white;padding:28px 18px}header .wrap,main,footer{max-width:1050px;margin:auto}.brand{font-size:clamp(25px,5vw,38px);font-weight:bold}.tag{opacity:.94}.nav{display:flex;gap:16px;flex-wrap:wrap;margin-top:12px}.nav a{color:white}main{padding:22px 15px}.hero,.panel,.chapter,.ad{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:20px;margin:16px 0;box-shadow:0 5px 18px #1231}.hero h1{margin-top:0}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:13px}.chapter{margin:0}.chapter h3{margin-top:0;color:var(--brand)}button{background:var(--brand);color:white;border:0;border-radius:10px;padding:10px 16px;font:inherit;cursor:pointer}button:hover{filter:brightness(.92)}.lesson{display:none;margin-top:14px;padding-top:12px;border-top:1px solid var(--line)}.lesson.open{display:block}.example{background:#eff8fb;padding:12px;border-radius:10px}.ad{border:2px dashed #b6c8d3;text-align:center;color:var(--muted);box-shadow:none}.question{padding:12px;background:#f7fafc;border-radius:10px;margin:10px 0}label{display:block}footer{padding:24px 16px;color:var(--muted)}a{color:var(--brand)}small{color:var(--muted)}.notice{font-size:13px;color:var(--muted)}
-</style></head>
+</style><style>
+/* پس‌زمینه تازه و آرامِ آموزشی */
+:root{--bg:#edf5ff;--brand:#176b87;--line:#d7e6f2}
+html{scroll-behavior:smooth}
+body{
+ background:
+   radial-gradient(ellipse at 12% 12%,rgba(111,190,255,.25),transparent 32%),
+   radial-gradient(ellipse at 88% 28%,rgba(190,166,255,.22),transparent 30%),
+   radial-gradient(ellipse at 48% 88%,rgba(120,220,204,.18),transparent 34%),
+   linear-gradient(135deg,#f4f9ff 0%,#edf5ff 48%,#f7f3ff 100%);
+ background-attachment:fixed;
+}
+body:before{
+ content:"＋   ÷   ×       ۷   △       ۳   ○       =";
+ position:fixed;inset:0;z-index:-1;pointer-events:none;
+ display:block;padding:28px;word-spacing:38px;letter-spacing:16px;
+ color:rgba(35,111,151,.055);font-size:clamp(22px,4vw,42px);
+ line-height:3.8;white-space:normal;overflow:hidden;
+}
+header{
+ background:linear-gradient(115deg,rgba(18,65,101,.97),rgba(17,132,157,.94) 58%,rgba(92,112,190,.94));
+ box-shadow:0 8px 28px rgba(22,76,112,.18);
+}
+.hero,.panel,.chapter{
+ background:rgba(255,255,255,.91);
+ border:1px solid rgba(198,220,238,.9);
+ box-shadow:0 10px 28px rgba(35,83,125,.09);
+ backdrop-filter:blur(7px);
+}
+.hero{background:linear-gradient(125deg,rgba(255,255,255,.96),rgba(235,247,255,.94))}
+.chapter{transition:transform .2s ease,box-shadow .2s ease}
+.chapter:hover{transform:translateY(-3px);box-shadow:0 14px 30px rgba(35,83,125,.14)}
+.example{background:linear-gradient(120deg,#edf9ff,#f1f0ff);border-right:4px solid #65a9c5}
+.ad{background:rgba(255,255,255,.66)}
+#quiz{background:rgba(255,255,255,.94)}
+footer{color:#536b83}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.chapter{transition:none}}
+</style>
+</head>
 <body>
 <header><div class="wrap"><div class="brand">📘 ریاضی‌یار چهارم</div><div class="tag">ریاضی را قدم‌به‌قدم، با مثال و تمرین یاد بگیر!</div><nav class="nav"><a href="#chapters">فصل‌ها</a><a href="#quiz">آزمون</a><a href="privacy.html">حریم خصوصی</a><a href="terms.html">شرایط استفاده</a></nav></div></header>
 <main>
