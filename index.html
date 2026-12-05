@@ -129,7 +129,7 @@ body:before{display:none !important;content:none !important}
 .video-lessons audio{width:100%;max-width:100%}
 .video-lessons a[download]{display:none!important}
 </style>
-</head>
+<style>.question label.answer-correct{background:#e8f8ed;border-radius:8px;padding:3px 8px;color:#17643a}.question label.answer-wrong{background:#fff0f0;border-radius:8px;padding:3px 8px;color:#a12626}.answer-note{font-size:.9em;margin-right:6px}.question label.answer-correct input,.question label.answer-wrong input{accent-color:#16834b}#result{padding:12px;border-radius:10px;background:#eaf5ff;font-weight:bold}</style></head>
 <body>
 <header><div class="wrap"><div class="brand">📘 ریاضی‌یار چهارم</div><div class="tag">ریاضی را قدم‌به‌قدم، با مثال و تمرین یاد بگیر!</div><nav class="nav"><a href="#chapters">فصل‌ها</a><a href="#quiz">آزمون ۱۰۰ سؤالی</a><a href="#study-guide">روش مطالعه</a><a href="privacy.html">حریم خصوصی</a><a href="terms.html">شرایط استفاده</a></nav></div></header>
 <main>
@@ -307,5 +307,5 @@ body:before{display:none !important;content:none !important}
 </main><footer>© ریاضی‌یار چهارم | <a href="privacy.html">حریم خصوصی</a> · <a href="terms.html">شرایط استفاده</a><p class="notice">راه ارتباطی مدیر سایت پس از تعیین نشانی رسمی به این بخش افزوده می‌شود.</p></footer>
 <script>
 function toggle(id){document.getElementById(id).classList.toggle('open')}
-function grade(){let score=0,answered=0,total=100;for(let i=1;i<=total;i++){let a=document.querySelector('input[name=q'+i+']:checked');if(a){answered++;if(a.value==='1')score++}}let result=document.getElementById('result');result.textContent='نتیجه شما: '+score+' پاسخ درست از '+total+' سؤال. به '+answered+' سؤال پاسخ داده‌اید.'+(answered<total?' برای نتیجه کامل، بقیه سؤال‌ها را هم پاسخ بده.':'');}
+function grade(){let score=0,answered=0,total=100;for(let i=1;i<=total;i++){let q=document.querySelector('input[name=q'+i+']')?.closest('.question');if(!q)continue;q.querySelectorAll('label').forEach(l=>{l.classList.remove('answer-correct','answer-wrong');let tag=l.querySelector('.answer-note');if(tag)tag.remove()});let choices=q.querySelectorAll('input[name=q'+i+']');let selected=q.querySelector('input[name=q'+i+']:checked');if(selected){answered++;if(selected.value==='1')score++}choices.forEach(input=>{let label=input.closest('label');if(input.value==='1'){label.classList.add('answer-correct');let note=document.createElement('strong');note.className='answer-note';note.textContent=' ✓ پاسخ درست';label.appendChild(note)}else if(selected===input){label.classList.add('answer-wrong');let note=document.createElement('strong');note.className='answer-note';note.textContent=' ✗ پاسخ شما';label.appendChild(note)}})}let percent=score;let result=document.getElementById('result');result.textContent='نتیجه شما: '+score+' پاسخ درست از '+total+' سؤال ('+percent+'٪). پاسخ داده‌شده: '+answered+' از '+total+'؛ بی‌پاسخ: '+(total-answered)+'. '+(answered<total?'پاسخ‌های درست نیز کنار هر سؤال مشخص شده‌اند.':'آفرین! آزمون را کامل کردی. پاسخ‌های درست و نادرست را مرور کن.');result.scrollIntoView({behavior:'smooth',block:'center'});}
 </script></body></html>
